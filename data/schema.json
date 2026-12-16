@@ -1,0 +1,214 @@
+{
+  "repo": "web-social-data-api-benchmark-2026",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "providers_20_benchmark_scores_2026.parquet",
+      "rows": 20,
+      "bytes": 4090,
+      "columns": [
+        {
+          "column": "vendor_key",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "vendor_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "tier",
+          "type": "BIGINT"
+        },
+        {
+          "column": "hq",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "founded",
+          "type": "BIGINT"
+        },
+        {
+          "column": "entry_plan_usd_mo",
+          "type": "BIGINT"
+        },
+        {
+          "column": "price_per_1k_usd",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "score_price",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "score_coverage",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "score_ease",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "score_speed",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "score_reliability",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "score_docs",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "score_support",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "score_ai_ready",
+          "type": "DOUBLE"
+        }
+      ],
+      "sample_rows": 20
+    },
+    {
+      "file": "platforms_121_live_catalog_2026.parquet",
+      "rows": 121,
+      "bytes": 4947,
+      "columns": [
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "capabilities_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "min_request_usd",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "modes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sample_actions",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "synced_at_utc",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "endpoints_871_usd_pricing_2026.parquet",
+      "rows": 871,
+      "bytes": 11789,
+      "columns": [
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "action",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price_usd_per_call",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "price_usd_per_1k_calls",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "rows_per_unit",
+          "type": "BIGINT"
+        },
+        {
+          "column": "mode",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "required_params",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "available",
+          "type": "BOOLEAN"
+        },
+        {
+          "column": "snapshot_utc",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "empirical_price_index_39_providers_2026q4.parquet",
+      "rows": 1,
+      "bytes": 2001,
+      "columns": [
+        {
+          "column": "edition",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "read_at",
+          "type": "DATE"
+        },
+        {
+          "column": "providers_audited",
+          "type": "BIGINT"
+        },
+        {
+          "column": "search_providers_n",
+          "type": "BIGINT"
+        },
+        {
+          "column": "search_median_entry_usd_1k",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "search_median_lowest_usd_1k",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "serp_median_entry_usd_1k",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "ai_search_median_entry_usd_1k",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "data_providers_n",
+          "type": "BIGINT"
+        },
+        {
+          "column": "captcha_providers_n",
+          "type": "BIGINT"
+        },
+        {
+          "column": "reference_doi",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}

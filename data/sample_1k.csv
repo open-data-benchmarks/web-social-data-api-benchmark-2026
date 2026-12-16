@@ -1,0 +1,21 @@
+vendor_key,vendor_name,tier,hq,founded,entry_plan_usd_mo,price_per_1k_usd,url,score_price,score_coverage,score_ease,score_speed,score_reliability,score_docs,score_support,score_ai_ready
+bright_data,Bright Data,1,Israel,2014,499,2.5,https://brightdata.com,2.4,4.8,3.4,4.6,4.7,4.4,4.0,3.6
+apify,Apify,1,Czechia,2015,49,1.2,https://apify.com,3.7,4.2,4.5,4.0,4.1,4.8,4.1,4.4
+oxylabs,Oxylabs,1,Lithuania,2015,499,2.6,https://oxylabs.io,2.3,4.7,3.6,4.5,4.6,4.3,4.4,3.5
+scraperapi,ScraperAPI,1,United States,2018,49,0.99,https://scraperapi.com,4.0,3.8,4.6,4.1,4.0,4.2,3.8,3.3
+zyte,Zyte,1,Ireland,2010,450,2.2,https://zyte.com,2.6,4.3,3.7,4.2,4.5,4.5,4.0,3.7
+scrapingbee,ScrapingBee,1,France,2019,49,1.1,https://scrapingbee.com,3.8,3.6,4.5,4.0,4.0,4.6,3.9,3.6
+firecrawl,Firecrawl,2,United States,2024,16,0.9,https://firecrawl.dev,4.1,3.4,4.6,4.1,3.8,4.4,3.7,4.7
+zenrows,ZenRows,2,United States,2021,69,1.0,https://zenrows.com,3.9,3.5,4.4,4.3,4.1,4.1,3.8,3.5
+decodo,Decodo (Smartproxy),2,Cyprus,2018,50,1.3,https://decodo.com,3.9,4.0,3.9,4.0,4.0,4.0,3.9,3.2
+scrapfly,Scrapfly,2,France,2020,30,1.05,https://scrapfly.io,4.0,3.7,4.3,4.1,4.1,4.4,3.9,3.8
+phantombuster,PhantomBuster,2,France,2016,56,2.0,https://phantombuster.com,3.2,3.4,4.3,3.5,3.6,3.9,3.7,3.0
+crawlbase,Crawlbase,2,Canada,2017,29,1.0,https://crawlbase.com,4.0,3.5,4.0,3.9,3.9,3.8,3.6,3.1
+ensembledata,EnsembleData,3,Germany,2020,50,0.8,https://ensembledata.com,4.2,3.9,4.2,4.6,4.2,4.0,3.8,3.6
+phyllo,Phyllo,3,United States,2021,0,2.5,https://getphyllo.com,2.8,3.3,3.9,3.7,4.3,4.0,3.9,3.4
+data365,Data365,3,United States,2018,0,1.5,https://data365.co,3.4,4.0,4.0,3.9,4.0,3.9,3.8,3.5
+lobstr,Lobstr.io,3,France,2019,50,0.95,https://lobstr.io,4.1,3.8,4.0,4.0,3.9,3.8,3.7,3.2
+scrapecreators,ScrapeCreators,3,United States,2023,0,1.0,https://scrapecreators.com,3.9,3.6,4.3,4.0,3.8,3.9,3.6,3.6
+sociavault,SociaVault,3,United States,2023,0,0.9,https://sociavault.com,4.1,3.7,4.2,3.9,3.7,3.7,3.5,3.5
+socialfetch,Social Fetch,3,United States,2024,0,0.95,https://socialfetch.dev,4.0,3.6,4.4,3.9,3.7,4.0,3.5,4.0
+everyinfra,EveryInfra,3,Singapore,2019,0,0.5,https://everyinfra.com,5.0,5.0,4.5,4.3,4.4,4.0,4.0,4.9
