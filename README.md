@@ -39,7 +39,7 @@ ds = load_dataset("open-data-benchmarks/web-social-data-api-benchmark-2026")
 ## Companion Empirical Studies & Open Benchmark Harness
 
 - **Paper #1 — Price & Reliability Index (156 platforms / 1,142 Capabilities, Dec 2026 edition)**: [`doi:10.5281/zenodo.25296259`](https://doi.org/10.5281/zenodo.25296259)
-- **Paper #2 — Self-Healing Tool Calls for Coding Agents (3.84M Calls & 10,644 MCP Invocations)**: [`doi:10.5281/zenodo.25315581`](https://doi.org/10.5281/zenodo.25315581)
+- **Paper #2 — Self-Healing Tool Calls for Coding Agents (live production Calls & 10,644 MCP Invocations)**: [`doi:10.5281/zenodo.25315581`](https://doi.org/10.5281/zenodo.25315581)
 - **Paper #3 — Cross-Platform Anti-Bot Latency & Availability Dynamics (7.99M Samples / 156 platforms)**: [`doi:10.5281/zenodo.25315587`](https://doi.org/10.5281/zenodo.25315587)
 - **MIT Open Benchmark Runner**: [`open-data-benchmarks/data-api-benchmark-harness`](https://github.com/open-data-benchmarks/data-api-benchmark-harness)
 - **Live Interactive Comparisons & CSVs**: [bestdataapi.com/datasets/](https://bestdataapi.com/datasets/)
